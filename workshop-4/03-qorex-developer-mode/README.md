@@ -31,6 +31,9 @@ Packages that plug QoreX into the usual kits, all on npm:
 
 ### Step 1: turn on Developer mode
 
+The steps below are for the extension 0.4.5 on Chrome or Firefox. In the QoreX app you turn
+Developer mode on in Settings. The Safari extension is an older version.
+
 In the extension, click the version number (`v0.4.5`) at the bottom of the home screen seven
 times. A **Developer mode** box appears with:
 
