@@ -1,0 +1,15 @@
+{
+  "name": "qday-ibc-demo",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Workshop 4: send QOR from the QoreChain testnet to the Cosmos Hub testnet over IBC and back (testnet only)",
+  "dependencies": {
+    "@qorechain/qoresign": "0.1.0",
+    "@cosmjs/amino": "0.39.0",
+    "@cosmjs/proto-signing": "0.39.0",
+    "@cosmjs/stargate": "0.39.0",
+    "cosmjs-types": "0.11.0",
+    "@scure/bip39": "2.4.0"
+  }
+}

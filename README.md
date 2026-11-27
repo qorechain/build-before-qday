@@ -40,6 +40,14 @@ that way.
 | [01-qoreseal](workshop-3/01-qoreseal) | JavaScript, `@qorechain/qoreseal`, `@qorechain/qoresign` | Encrypt a message to a `qor1...` address with ML-KEM-1024: keys registered on chain, a signed recipient card, tamper refusal, several recipients, key rotation |
 | [02-cross-vm](workshop-3/02-cross-vm) | Solidity + TypeScript (Foundry), Rust (CosmWasm) | An EVM contract that writes into a governance-approved Native contract in the same transaction, through the bridge at `0x...0901`; both sides change or neither does |
 
+## Workshop 4: rollups, IBC and QoreX for developers (27 November 2026)
+
+| App | Language, package | What it shows |
+|---|---|---|
+| [01-rollup](workshop-4/01-rollup) | JavaScript, `@qorechain/rdk` | An optimistic rollup on QoreChain: batches signed with ML-DSA-87, a withdrawal paid with a Merkle proof, a settlement receipt anyone can verify, a fraud caught by a watchtower and a slashed bond |
+| [02-ibc](workshop-4/02-ibc) | JavaScript, `@qorechain/qoresign`, cosmjs | QOR to the Cosmos Hub testnet and back over IBC, relayed by QORel, signed post-quantum on the QoreChain side |
+| [03-qorex-developer-mode](workshop-4/03-qorex-developer-mode) | QoreX 1.2.5 / 0.4.5 | The providers a dApp talks to, the integration packages, Developer mode, the request log and the transaction inspector |
+
 ## Testnet
 
 | | |

@@ -1,0 +1,11 @@
+{
+  "name": "qday-rollup-demo",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Workshop 4: run an optimistic rollup on the QoreChain testnet with the RDK (testnet only)",
+  "dependencies": {
+    "@qorechain/rdk": "0.9.0",
+    "@cosmjs/crypto": "0.39.0"
+  }
+}
