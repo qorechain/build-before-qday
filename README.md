@@ -47,6 +47,7 @@ that way.
 | [01-rollup](workshop-4/01-rollup) | JavaScript, `@qorechain/rdk` | An optimistic rollup on QoreChain: batches signed with ML-DSA-87, a withdrawal paid with a Merkle proof, a settlement receipt anyone can verify, a fraud caught by a watchtower and a slashed bond |
 | [02-ibc](workshop-4/02-ibc) | JavaScript, `@qorechain/qoresign`, cosmjs | QOR to the Cosmos Hub testnet and back over IBC, relayed by QORel, signed post-quantum on the QoreChain side |
 | [03-qorex-developer-mode](workshop-4/03-qorex-developer-mode) | QoreX 1.2.5 / 0.4.5 | The providers a dApp talks to, the integration packages, Developer mode, the request log and the transaction inspector |
+| [04-anchor-verifier](workshop-4/04-anchor-verifier) | Solidity + TypeScript, Foundry, `viem` | Check a rollup's ML-DSA-87 settlement anchor from a contract with `pqcKeyStatus` and `pqcVerify`: the v2 anchor bytes rebuilt on chain, a pinned creator key, a latch on two signed roots for one height, and a no-key check of any live rollup |
 
 ## Testnet
 
